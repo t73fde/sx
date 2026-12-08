@@ -51,7 +51,7 @@ type Sequence interface {
 // GetSequence returns the object as a Sequence, if possible.
 func GetSequence(obj Object) (Sequence, bool) {
 	if IsNil(obj) {
-		return nil, true
+		return Nil(), true
 	}
 	v, ok := obj.(Sequence)
 	return v, ok
